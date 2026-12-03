@@ -1,0 +1,14 @@
+/config/database.php
+*.sql
+.env
+.env.*
+*.log
+Thumbs.db
+.DS_Store
+/uploads/
+config/
+/create_admin.php
+/test.php
+/test_connection.php
+/config/
+/assets/uploads/
